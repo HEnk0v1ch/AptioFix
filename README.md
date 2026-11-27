@@ -80,3 +80,25 @@ build and offline smoke tests and uploads the executable and checksum.
 The source uses Windows APIs and .NET Framework libraries. The executable
 distribution does not bundle third-party libraries or the Microsoft runtime.
 AptioFix source is provided under the [MIT License](LICENSE).
+
+## Contributing
+
+Run the offline smoke tests before submitting a change. Use synthetic fixtures
+and keep raw firmware data and device identifiers private. Compatibility reports
+should include the board and firmware identifiers and the exact read operation
+tested. See [Security policy](SECURITY.md) for vulnerability reports.
+
+## Version 1.0.0
+
+The initial release includes read-only AMI Setup diagnostics, private backups,
+offline integrity checks, and a Windows x64 build with SHA-256 checksums.
+
+## Console preview
+
+**Command overview**
+
+![AptioFix help output showing diagnostics, backup, compatibility, recovery, and other commands](docs/images/command-overview.png)
+
+**Offline verification and dry run**
+
+![AptioFix validates a synthetic backup and reports that firmware writes are blocked](docs/images/backup-verification.png)
