@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/aptiofix-logo.png" width="280" alt="AptioFix logo with a black hammer and violet glow">
+</p>
+
 # AptioFix
 
 AptioFix is a Windows x64 console utility for diagnosing access to AMI Aptio UEFI
