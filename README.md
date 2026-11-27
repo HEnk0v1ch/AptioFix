@@ -7,7 +7,7 @@ by henkov1ch.
 Version 1.0.0 performs read-only firmware operations. Recovery and restore are
 blocked because no firmware layout has been verified for writing.
 
-## Requirements
+## 🖥️ Requirements
 
 - Windows 11 x64 with .NET Framework 4.8 or later. The distribution contains one
   executable and uses the Windows .NET Framework installation.
@@ -15,7 +15,7 @@ blocked because no firmware layout has been verified for writing.
 - An elevated Windows terminal and access to the
   `SeSystemEnvironmentPrivilege` privilege for diagnostics and backup.
 
-## Usage
+## ⌨️ Usage
 
 Launch `AptioFix.exe` in an interactive terminal for the command menu, or invoke
 an operation directly:
@@ -35,7 +35,7 @@ an operation directly:
 Exit codes are 0 for success, 1 for an operation failure, 2 for invalid usage,
 and 4 for a blocked firmware operation or compatibility check.
 
-## Confirmed compatibility
+## 🔍 Confirmed compatibility
 
 | Board identifier | Firmware | Evidence | Write support in v1.0.0 |
 | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ The observed size and attributes describe that one system. They provide
 insufficient evidence for a firmware-specific setting offset or allowed values.
 Diagnostics may work on other systems with UEFI runtime access.
 
-## Backup and recovery
+## 💾 Backup and recovery
 
 1. Run `diagnostics` in an elevated terminal to check whether Setup is readable.
 2. Run `backup` with a new `.afbackup` filename in a private local directory.
@@ -63,7 +63,7 @@ incompatible data can prevent startup or access to BIOS Setup. Verified write
 support would require an exact firmware identity, varstore and attributes,
 buffer size, field location and width, and valid values.
 
-## Build and verify
+## 🛠️ Build and verify
 
 Run these commands in PowerShell from the repository root. The build uses the
 x64 C# compiler included with .NET Framework 4.x on Windows.
